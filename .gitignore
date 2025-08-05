@@ -1,0 +1,5 @@
+// default binary
+**/stdio-log-middleman
+
+// ignore logs
+**/*.log
